@@ -1,0 +1,17 @@
+cmake_minimum_required(VERSION 3.16)
+project(studio_cpp17_module06 LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+add_executable(m06_01_raii 06_modern/01_raii.cpp)
+add_executable(m06_02_unique_ptr 06_modern/02_unique_ptr.cpp)
+add_executable(m06_03_shared_ptr 06_modern/03_shared_ptr.cpp)
+add_executable(m06_04_weak_ptr 06_modern/04_weak_ptr.cpp)
+add_executable(m06_05_lambda 06_modern/05_lambda.cpp)
+add_executable(m06_06_lambda_capture 06_modern/06_lambda_capture.cpp)
+add_executable(m06_07_template_function 06_modern/07_template_function.cpp)
+add_executable(m06_08_template_class 06_modern/08_template_class.cpp)
+add_executable(m06_09_move_vector 06_modern/09_move_vector.cpp)
+add_executable(m06_10_move_owner 06_modern/10_move_owner.cpp)
